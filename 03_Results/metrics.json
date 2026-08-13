@@ -1,0 +1,8 @@
+{
+  "project": "10_NeuralODE_VanDerPol",
+  "mu": 1.5,
+  "trajectories": 12,
+  "deriv_R2": 1.0,
+  "forecast_rel_l2": 0.0819,
+  "seed": 0
+}
